@@ -6,11 +6,12 @@
   'use strict';
 
   /* ===== SITE SETTINGS =====
-   After AdSense approval, paste your publisher id below (looks like 'ca-pub-1234567890123456').
-   Ads load only after the visitor accepts. Set CONSENT_BANNER=false if you switch to Google's
-   own certified consent tool (Privacy & messaging in AdSense). */
+   The AdSense script (ca-pub-4112678750934820) is pasted in every page's <head>.
+   Consent: use Google's certified tool (AdSense > Privacy & messaging), so CONSENT_BANNER is false.
+   Set CONSENT_BANNER=true only if you want the built-in banner, and then move the AdSense
+   script out of the <head> and put your id in ADSENSE_CLIENT so ads load after Accept. */
   var ADSENSE_CLIENT = '';
-  var CONSENT_BANNER = true;
+  var CONSENT_BANNER = false;
   var THEME_KEY = 'cpi-theme';
   var CONSENT_KEY = 'cpi-consent';
 
