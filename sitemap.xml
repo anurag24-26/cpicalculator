@@ -3,52 +3,74 @@
 
   <url>
     <loc>https://cpicalculator.in/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
 
   <url>
     <loc>https://cpicalculator.in/attendance.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
 
   <url>
     <loc>https://cpicalculator.in/sgpa-cgpa.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
 
   <url>
     <loc>https://cpicalculator.in/cgpa-percentage.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
 
   <url>
     <loc>https://cpicalculator.in/required-cgpa.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
 
   <url>
     <loc>https://cpicalculator.in/grade-calculator.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
 
   <url>
     <loc>https://cpicalculator.in/guides.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
 
   <url>
     <loc>https://cpicalculator.in/faq.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
 
   <url>
     <loc>https://cpicalculator.in/about.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
 
   <url>
     <loc>https://cpicalculator.in/contact.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+
+
+  <url>
+    <loc>https://cpicalculator.in/privacy-policy.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+
+  <url>
+    <loc>https://cpicalculator.in/terms.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+
+  <url>
+    <loc>https://cpicalculator.in/disclaimer.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
   </url>
 
 </urlset>

@@ -5,6 +5,15 @@
 (function () {
   'use strict';
 
+  /* ===== SITE SETTINGS =====
+   After AdSense approval, paste your publisher id below (looks like 'ca-pub-1234567890123456').
+   Ads load only after the visitor accepts. Set CONSENT_BANNER=false if you switch to Google's
+   own certified consent tool (Privacy & messaging in AdSense). */
+  var ADSENSE_CLIENT = '';
+  var CONSENT_BANNER = true;
+  var THEME_KEY = 'cpi-theme';
+  var CONSENT_KEY = 'cpi-consent';
+
   var ENGINEERING_URL = 'https://anurag24-26.github.io/anurag24codes/';
 
   var TOOLS = [
@@ -44,6 +53,28 @@
     'stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
     '<path d="M12 19V5M5 12l7-7 7 7"/></svg>';
 
+  var ICON_IG =
+    '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" ' +
+    'stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+    '<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/>' +
+    '<circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>';
+  var ICON_YT =
+    '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" ' +
+    'stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+    '<path d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.5 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1c.4-1.2.5-2.5.5-3.8s-.1-2.6-.5-3.8Z"/>' +
+    '<path d="m10 9.5 5 2.5-5 2.5v-5Z" fill="currentColor" stroke="none"/></svg>';
+
+  var LOGO_IMG = '<img src="logo.png" width="36" height="36" alt="" decoding="async">';
+  var ICON_SUN =
+    '<svg class="i-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" ' +
+    'stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+    '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
+  var ICON_MOON =
+    '<svg class="i-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" ' +
+    'stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+    '<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>';
+  var THEME_BTN = '<button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to light mode" title="Switch theme">' + ICON_SUN + ICON_MOON + '</button>';
+
   function cur(active) { return active ? ' is-current" aria-current="page' : ''; }
 
   /* ---------- Navbar ---------- */
@@ -67,8 +98,8 @@
     return '' +
       '<div class="nav" id="nav">' +
         '<div class="nav-inner">' +
-          '<a href="index.html" class="nav-brand" aria-label="Student Hub home">' +
-            '<span class="nav-mark">' + ICON_CAP + '</span>Student Hub' +
+          '<a href="index.html" class="nav-brand" aria-label="CPI Calculator home">' +
+            '<span class="nav-mark">' + LOGO_IMG + '</span>CPI Calculator' +
           '</a>' +
 
           '<nav class="nav-desktop" aria-label="Main navigation">' +
@@ -85,9 +116,11 @@
               'Engineering ' + ICON_OUT + '</a>' +
           '</nav>' +
 
+          '<div class="nav-actions">' + THEME_BTN +
           '<button type="button" id="navToggle" class="nav-burger" aria-label="Open menu" ' +
             'aria-expanded="false" aria-controls="navPanel">' +
             '<span></span><span></span><span></span></button>' +
+          '</div>' +
         '</div>' +
 
               '<div id="navPanel" class="nav-panel">' +
@@ -173,8 +206,12 @@
       '<div class="ft">' +
         '<div class="ft-grid">' +
           '<div>' +
-            '<a href="index.html" class="ft-brand"><span class="nav-mark">' + ICON_CAP + '</span>Student Hub</a>' +
+            '<a href="index.html" class="ft-brand"><span class="nav-mark">' + LOGO_IMG + '</span>CPI Calculator</a>' +
             '<p class="ft-blurb">Free, fast calculators for college students. Everything runs in your browser, so your marks are never uploaded.</p>' +
+            '<div class="ft-social">' +
+              '<a href="https://www.instagram.com/anurag24codes/" target="_blank" rel="noopener noreferrer me" aria-label="Instagram @anurag24codes">' + ICON_IG + '<span>Instagram</span></a>' +
+              '<a href="https://www.youtube.com/@anurag24Tripathi" target="_blank" rel="noopener noreferrer me" aria-label="YouTube @anurag24Tripathi">' + ICON_YT + '<span>YouTube</span></a>' +
+            '</div>' +
           '</div>' +
           '<div>' +
             '<h3 class="ft-title">Tools</h3>' +
@@ -190,10 +227,19 @@
               '<li><a href="' + ENGINEERING_URL + '" target="_blank" rel="noopener noreferrer">Engineering Resources ↗</a></li>' +
             '</ul>' +
           '</div>' +
+          '<div>' +
+            '<h3 class="ft-title">Legal</h3>' +
+            '<ul class="ft-list">' +
+              '<li><a href="privacy-policy.html">Privacy Policy</a></li>' +
+              '<li><a href="terms.html">Terms &amp; Conditions</a></li>' +
+              '<li><a href="disclaimer.html">Disclaimer</a></li>' +
+              (CONSENT_BANNER ? '<li><button type="button" id="cookieSettings" class="ft-linkbtn">Cookie Settings</button></li>' : '') +
+            '</ul>' +
+          '</div>' +
         '</div>' +
         '<div class="ft-bottom">' +
           '<p style="margin:0">© ' + new Date().getFullYear() +
-            ' CPI Calculator · Built by Anurag Tripathi · Made with <span class="ft-heart" aria-label="love">♥</span> for college students</p>' +
+            ' CPI Calculator (cpicalculator.in) · Built by Anurag Tripathi · Made with <span class="ft-heart" aria-label="love">♥</span> for college students</p>' +
           '<button type="button" id="toTop" class="ft-top" aria-label="Back to top">' + ICON_UP + ' Back to top</button>' +
         '</div>' +
       '</div>';
@@ -216,11 +262,82 @@
         '<span class="text-[var(--muted)]" aria-hidden="true">↗</span></a>';
   }
 
+
+  /* ---------- Theme ---------- */
+  function currentTheme() { return document.documentElement.getAttribute('data-theme') || 'dark'; }
+  function syncThemeBtn() {
+    var b = document.getElementById('themeToggle');
+    if (!b) return;
+    var light = currentTheme() === 'light';
+    b.setAttribute('aria-label', light ? 'Switch to dark mode' : 'Switch to light mode');
+    b.setAttribute('title', light ? 'Switch to dark mode' : 'Switch to light mode');
+  }
+  function setTheme(t) {
+    document.documentElement.setAttribute('data-theme', t);
+    try { localStorage.setItem(THEME_KEY, t); } catch (e) {}
+    var m = document.querySelector('meta[name="theme-color"]');
+    if (m) m.setAttribute('content', t === 'light' ? '#ffffff' : '#000000');
+    syncThemeBtn();
+  }
+  function wireTheme() {
+    var b = document.getElementById('themeToggle');
+    if (b) b.addEventListener('click', function () {
+      setTheme(currentTheme() === 'light' ? 'dark' : 'light');
+    });
+    syncThemeBtn();
+  }
+
+  /* ---------- Consent + ads ---------- */
+  function getConsent() { try { return localStorage.getItem(CONSENT_KEY); } catch (e) { return null; } }
+  function setConsent(v) { try { localStorage.setItem(CONSENT_KEY, v); } catch (e) {} }
+  function loadAds() {
+    if (!ADSENSE_CLIENT || window.__adsLoaded) return;
+    window.__adsLoaded = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.crossOrigin = 'anonymous';
+    s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + encodeURIComponent(ADSENSE_CLIENT);
+    document.head.appendChild(s);
+  }
+  function showBanner() {
+    if (document.getElementById('consentBanner')) return;
+    var d = document.createElement('div');
+    d.id = 'consentBanner';
+    d.className = 'cc';
+    d.setAttribute('role', 'dialog');
+    d.setAttribute('aria-label', 'Cookie consent');
+    d.innerHTML =
+      '<h2>Cookies and ads</h2>' +
+      '<p>We use cookies from Google and partners to show ads that keep this site free. ' +
+      'You can accept or reject non-essential cookies. Calculator inputs never leave your browser. ' +
+      '<a href="privacy-policy.html">Privacy Policy</a></p>' +
+      '<div class="cc-row">' +
+        '<button type="button" class="cc-btn cc-yes" id="ccYes">Accept</button>' +
+        '<button type="button" class="cc-btn cc-no" id="ccNo">Reject</button>' +
+      '</div>';
+    document.body.appendChild(d);
+    document.getElementById('ccYes').addEventListener('click', function () {
+      setConsent('granted'); d.remove(); loadAds();
+    });
+    document.getElementById('ccNo').addEventListener('click', function () {
+      setConsent('denied'); d.remove();
+    });
+  }
+  function wireConsent() {
+    if (!CONSENT_BANNER) { loadAds(); return; }
+    var c = getConsent();
+    if (c === 'granted') loadAds();
+    if (!c) showBanner();
+    var cs = document.getElementById('cookieSettings');
+    if (cs) cs.addEventListener('click', showBanner);
+  }
+
   /* ---------- Mount ---------- */
   var header = document.getElementById('site-header');
   if (header) {
     header.innerHTML = buildNav();
     wireNav();
+    wireTheme();
   }
 
   var footer = document.getElementById('site-footer');
@@ -231,6 +348,8 @@
       window.scrollTo({ top: 0, behavior: 'smooth' });
     });
   }
+
+  wireConsent();
 
   var related = document.getElementById('related-tools');
   if (related) related.innerHTML = buildRelated();

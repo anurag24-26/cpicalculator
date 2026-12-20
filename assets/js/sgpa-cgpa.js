@@ -21,7 +21,7 @@ function addSemester(sgpa, credits) {
   row.innerHTML =
     '<div class="flex items-center justify-between mb-3">' +
       '<span class="sem-title text-xs uppercase tracking-wider text-[var(--muted)]"></span>' +
-      '<button type="button" class="remove-sem text-xs text-[var(--muted)] hover:text-white transition-colors">Remove</button>' +
+      '<button type="button" class="remove-sem text-xs text-[var(--muted)] hover:text-[var(--text)] transition-colors">Remove</button>' +
     '</div>' +
     '<div class="grid grid-cols-2 gap-3">' +
       '<div><label class="' + Calc.labelCls + '">SGPA</label>' +

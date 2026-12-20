@@ -47,7 +47,7 @@ function addComponent(name, weight) {
   row.innerHTML =
     '<div class="flex items-center justify-between mb-3">' +
       '<span class="comp-title text-xs uppercase tracking-wider text-[var(--muted)]"></span>' +
-      '<button type="button" class="remove-comp text-xs text-[var(--muted)] hover:text-white transition-colors">Remove</button>' +
+      '<button type="button" class="remove-comp text-xs text-[var(--muted)] hover:text-[var(--text)] transition-colors">Remove</button>' +
     '</div>' +
     '<label class="' + Calc.labelCls + '">Component name</label>' +
     '<input type="text" class="comp-name field w-full px-3 py-2 text-sm mb-3" placeholder="e.g. Quiz" value="' + Calc.esc(name || '') + '">' +

@@ -3,24 +3,24 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Grade Calculator | Weighted Marks to Final Percentage</title>
+<title>Grade Calculator | Weighted Marks to Final Percentage | CPI Calculator</title>
 <meta name="description" content="Weighted grade calculator for internals, mid-semester and end-semester marks. Get your final percentage and estimated grade instantly.">
 <meta name="keywords" content="grade calculator, weighted grade calculator, internal mid end semester marks calculator, final percentage calculator">
 <meta name="author" content="Anurag Tripathi">
 <meta name="theme-color" content="#000000">
-<link rel="canonical" href="https://anurag24-26.github.io/cpicalculator/grade-calculator.html">
+<link rel="canonical" href="https://cpicalculator.in/grade-calculator.html">
 
 <!-- Open Graph / Twitter -->
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Student Academic Utility Hub">
+<meta property="og:site_name" content="CPI Calculator">
 <meta property="og:title" content="Grade Calculator | Weighted Marks to Final Percentage">
 <meta property="og:description" content="Weighted grade calculator for internals, mid-semester and end-semester marks. Get your final percentage and estimated grade instantly.">
-<meta property="og:url" content="https://anurag24-26.github.io/cpicalculator/grade-calculator.html">
-<meta property="og:image" content="https://anurag24-26.github.io/cpicalculator/preview.png">
+<meta property="og:url" content="https://cpicalculator.in/grade-calculator.html">
+<meta property="og:image" content="https://cpicalculator.in/preview.png">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Grade Calculator | Weighted Marks to Final Percentage">
 <meta name="twitter:description" content="Weighted grade calculator for internals, mid-semester and end-semester marks. Get your final percentage and estimated grade instantly.">
-<meta name="twitter:image" content="https://anurag24-26.github.io/cpicalculator/preview.png">
+<meta name="twitter:image" content="https://cpicalculator.in/preview.png">
 
 <!-- Icons -->
 <link rel="icon" type="image/png" href="logo.png" />
@@ -29,10 +29,11 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<script>(function(){var t='dark';try{t=localStorage.getItem('cpi-theme')||'dark'}catch(e){}document.documentElement.setAttribute('data-theme',t);var m=document.querySelector('meta[name="theme-color"]');if(m&&t==='light')m.setAttribute('content','#ffffff')})();</script>
+<link rel="stylesheet" href="assets/css/tailwind.css">
 <link rel="stylesheet" href="assets/css/site.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Grade Calculator", "url": "https://anurag24-26.github.io/cpicalculator/grade-calculator.html", "description": "Weighted grade calculator for internals, mid-semester and end-semester marks. Get your final percentage and estimated grade instantly.", "applicationCategory": "EducationalApplication", "operatingSystem": "Any", "inLanguage": "en", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"}, "author": {"@type": "Person", "name": "Anurag Tripathi"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Grade Calculator", "url": "https://cpicalculator.in/grade-calculator.html", "description": "Weighted grade calculator for internals, mid-semester and end-semester marks. Get your final percentage and estimated grade instantly.", "applicationCategory": "EducationalApplication", "operatingSystem": "Any", "inLanguage": "en", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"}, "author": {"@type": "Person", "name": "Anurag Tripathi"}}</script>
 </head>
 <body class="min-h-screen flex flex-col" data-page="grade-calculator">
 
@@ -41,7 +42,7 @@
   <noscript>
     <nav class="border-b border-[var(--line)]" aria-label="Main navigation">
       <div class="container mx-auto flex flex-wrap gap-x-6 gap-y-2 px-6 py-5 max-w-3xl text-sm">
-        <a href="index.html" class="font-semibold">Student Hub</a>
+        <a href="index.html" class="font-semibold">CPI Calculator</a>
         <a href="index.html" class="nav-link">Home</a>
         <a href="attendance.html" class="nav-link">Tools</a>
         <a href="guides.html" class="nav-link">Guides</a>
@@ -95,12 +96,36 @@
         <p>Once you know your grades, turn them into a CPI with the <a href="index.html#calculator">CPI calculator</a>.</p>
       </section>
 
+      <section class="prose-lite mt-16" aria-labelledby="gr-examples">
+        <h2 id="gr-examples">Example: how much do you need in the end exam?</h2>
+        <p>Internal carries 30% and you scored 24 out of 30. Mid semester carries 20% and you scored 15 out of 20. The end semester carries 50% and has not happened yet.</p>
+        <ul>
+          <li>Marks earned so far: 24 + 15 = <strong>39</strong> out of the 50 weight that is complete, so you are standing at 78%.</li>
+          <li>For a final of 75% you need 75 − 39 = 36 out of the 50 end-semester weight, which is <strong>72%</strong> in that exam.</li>
+          <li>For a final of 90% you would need 51 out of 50, which is impossible, so the target would be out of reach.</li>
+        </ul>
+        <p>Leaving the score blank for an exam that has not happened lets you see your standing so far, and you can then test different scores for the remaining component.</p>
+
+        <p>Run the tool again with a realistic, a hopeful and a worst-case score to see the full range of final results before the exam. This helps you decide how much study time each remaining component deserves.</p>
+
+        <h2 id="gr-faq">Grade calculator FAQ</h2>
+        <h3>Do the weights have to add up to 100?</h3>
+        <p>Use weights that match your course scheme, usually 100% in total, so the final figure reads as a percentage of the full course.</p>
+        <h3>Can I use it for any university?</h3>
+        <p>Yes. The weighted-average maths is the same everywhere. Only the weights and the grade bands change, so enter your own scheme.</p>
+        <h3>What is the difference between this and CPI?</h3>
+        <p>This tool turns marks into one course percentage. CPI averages grade points across many subjects using credits. Use the <a href="index.html#calculator">CPI calculator</a> once you have your grade points.</p>
+        <h3>Are the grade letters official?</h3>
+        <p>No. Grade bands are a common default and many universities use relative grading. Treat the letter as an estimate, and verify with your own policy. See the <a href="disclaimer.html">disclaimer</a>.</p>
+        <h3>Does it store my marks?</h3>
+        <p>No. Everything runs in your browser and nothing is uploaded or saved.</p>
+      </section>
       <section id="related-tools" class="mt-16" aria-label="More student tools"></section>
     </div>
   </main>
 
   <!-- Footer (rendered by assets/js/site.js) -->
-  <footer id="site-footer" class="border-t border-[var(--line)] text-[var(--muted)] text-xs"></footer>
+  <footer id="site-footer" class="border-t border-[var(--line)] text-[var(--muted)] text-xs"><noscript><nav class="px-6 py-6 text-center text-xs" aria-label="Footer navigation"><a href="privacy-policy.html" class="nav-link">Privacy Policy</a> · <a href="terms.html" class="nav-link">Terms &amp; Conditions</a> · <a href="disclaimer.html" class="nav-link">Disclaimer</a> · <a href="about.html" class="nav-link">About</a> · <a href="contact.html" class="nav-link">Contact</a> · <a href="https://www.instagram.com/anurag24codes/" class="nav-link" rel="noopener noreferrer me">Instagram</a> · <a href="https://www.youtube.com/@anurag24Tripathi" class="nav-link" rel="noopener noreferrer me">YouTube</a></nav></noscript></footer>
 
   <script src="assets/js/site.js"></script>
   <script src="assets/js/calc-utils.js"></script>

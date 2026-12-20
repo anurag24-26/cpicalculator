@@ -3,24 +3,24 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Required CGPA Calculator | SGPA Needed for Target CGPA</title>
+<title>Required CGPA Calculator | SGPA Needed for Target CGPA | CPI Calculator</title>
 <meta name="description" content="Find the SGPA you need in your remaining semesters to reach your target CGPA, based on your current CGPA and credits.">
 <meta name="keywords" content="required CGPA calculator, target CGPA calculator, SGPA needed for target CGPA, CGPA predictor">
 <meta name="author" content="Anurag Tripathi">
 <meta name="theme-color" content="#000000">
-<link rel="canonical" href="https://anurag24-26.github.io/cpicalculator/required-cgpa.html">
+<link rel="canonical" href="https://cpicalculator.in/required-cgpa.html">
 
 <!-- Open Graph / Twitter -->
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Student Academic Utility Hub">
+<meta property="og:site_name" content="CPI Calculator">
 <meta property="og:title" content="Required CGPA Calculator | SGPA Needed for Target CGPA">
 <meta property="og:description" content="Find the SGPA you need in your remaining semesters to reach your target CGPA, based on your current CGPA and credits.">
-<meta property="og:url" content="https://anurag24-26.github.io/cpicalculator/required-cgpa.html">
-<meta property="og:image" content="https://anurag24-26.github.io/cpicalculator/preview.png">
+<meta property="og:url" content="https://cpicalculator.in/required-cgpa.html">
+<meta property="og:image" content="https://cpicalculator.in/preview.png">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Required CGPA Calculator | SGPA Needed for Target CGPA">
 <meta name="twitter:description" content="Find the SGPA you need in your remaining semesters to reach your target CGPA, based on your current CGPA and credits.">
-<meta name="twitter:image" content="https://anurag24-26.github.io/cpicalculator/preview.png">
+<meta name="twitter:image" content="https://cpicalculator.in/preview.png">
 
 <!-- Icons -->
 <link rel="icon" type="image/png" href="logo.png" />
@@ -29,10 +29,11 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<script>(function(){var t='dark';try{t=localStorage.getItem('cpi-theme')||'dark'}catch(e){}document.documentElement.setAttribute('data-theme',t);var m=document.querySelector('meta[name="theme-color"]');if(m&&t==='light')m.setAttribute('content','#ffffff')})();</script>
+<link rel="stylesheet" href="assets/css/tailwind.css">
 <link rel="stylesheet" href="assets/css/site.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Required CGPA Predictor", "url": "https://anurag24-26.github.io/cpicalculator/required-cgpa.html", "description": "Find the SGPA you need in your remaining semesters to reach your target CGPA, based on your current CGPA and credits.", "applicationCategory": "EducationalApplication", "operatingSystem": "Any", "inLanguage": "en", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"}, "author": {"@type": "Person", "name": "Anurag Tripathi"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Required CGPA Predictor", "url": "https://cpicalculator.in/required-cgpa.html", "description": "Find the SGPA you need in your remaining semesters to reach your target CGPA, based on your current CGPA and credits.", "applicationCategory": "EducationalApplication", "operatingSystem": "Any", "inLanguage": "en", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"}, "author": {"@type": "Person", "name": "Anurag Tripathi"}}</script>
 </head>
 <body class="min-h-screen flex flex-col" data-page="required-cgpa">
 
@@ -41,7 +42,7 @@
   <noscript>
     <nav class="border-b border-[var(--line)]" aria-label="Main navigation">
       <div class="container mx-auto flex flex-wrap gap-x-6 gap-y-2 px-6 py-5 max-w-3xl text-sm">
-        <a href="index.html" class="font-semibold">Student Hub</a>
+        <a href="index.html" class="font-semibold">CPI Calculator</a>
         <a href="index.html" class="nav-link">Home</a>
         <a href="attendance.html" class="nav-link">Tools</a>
         <a href="guides.html" class="nav-link">Guides</a>
@@ -96,12 +97,32 @@
         <p>For practical tips, read <a href="guides.html#improve-cgpa">how to improve your CGPA</a>.</p>
       </section>
 
+      <section class="prose-lite mt-16" aria-labelledby="req-examples">
+        <h2 id="req-examples">More examples and limits</h2>
+        <p><strong>Example 2:</strong> current CGPA 8.0 over 100 completed credits, 60 credits remaining, target 8.5. Required SGPA = (8.5 × 160 − 8.0 × 100) ÷ 60 = 560 ÷ 60 = <strong>9.33</strong>. You need a very strong run to move the CGPA by half a point.</p>
+        <p><strong>When the target is out of reach:</strong> current CGPA 6.5 over 120 credits, 40 credits left, target 8.5. Required SGPA = (8.5 × 160 − 6.5 × 120) ÷ 40 = 14.5, which is above the 10-point maximum. Even straight 10s would only reach (6.5 × 120 + 10 × 40) ÷ 160 = 7.375. If the answer is above 10, lower the target or plan for a smaller improvement.</p>
+        <p>The earlier your semester, the easier it is to move your CGPA, because remaining credits carry more weight.</p>
+
+        <p>Use the result as a planning number, not a promise. Re-run the tool after every result so the target stays based on your latest CGPA and credits.</p>
+
+        <h2 id="req-faq">Required CGPA FAQ</h2>
+        <h3>Should I enter credits or number of semesters?</h3>
+        <p>Enter credits. CGPA is credit-weighted, so credits give an accurate answer. Semesters with equal credits give the same result as counting semesters.</p>
+        <h3>What does it mean if the required SGPA is above 10?</h3>
+        <p>The target cannot be reached with the credits remaining. Lower the target or check whether backlog or improvement exams are allowed by your university.</p>
+        <h3>Does the required SGPA apply to every semester?</h3>
+        <p>It is the average SGPA you need across all remaining credits. You can score higher in some semesters and lower in others, as long as the credit-weighted average matches.</p>
+        <h3>How are backlogs handled?</h3>
+        <p>Universities treat backlogs and repeated courses differently. Use the credits and CGPA printed on your latest marksheet, and read your regulations for the exact rule. See the <a href="disclaimer.html">disclaimer</a>.</p>
+        <h3>Where do I find my completed credits?</h3>
+        <p>Your semester marksheets or student portal show credits earned. Add them up across completed semesters.</p>
+      </section>
       <section id="related-tools" class="mt-16" aria-label="More student tools"></section>
     </div>
   </main>
 
   <!-- Footer (rendered by assets/js/site.js) -->
-  <footer id="site-footer" class="border-t border-[var(--line)] text-[var(--muted)] text-xs"></footer>
+  <footer id="site-footer" class="border-t border-[var(--line)] text-[var(--muted)] text-xs"><noscript><nav class="px-6 py-6 text-center text-xs" aria-label="Footer navigation"><a href="privacy-policy.html" class="nav-link">Privacy Policy</a> · <a href="terms.html" class="nav-link">Terms &amp; Conditions</a> · <a href="disclaimer.html" class="nav-link">Disclaimer</a> · <a href="about.html" class="nav-link">About</a> · <a href="contact.html" class="nav-link">Contact</a> · <a href="https://www.instagram.com/anurag24codes/" class="nav-link" rel="noopener noreferrer me">Instagram</a> · <a href="https://www.youtube.com/@anurag24Tripathi" class="nav-link" rel="noopener noreferrer me">YouTube</a></nav></noscript></footer>
 
   <script src="assets/js/site.js"></script>
   <script src="assets/js/calc-utils.js"></script>
